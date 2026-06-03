@@ -1,6 +1,6 @@
 {
   "$schema": "https://dl.viam.dev/module.schema.json",
-  "module_id": "231c88e0-0892-4cdb-99e8-07f90b1b45c0:build-test-module",
+  "module_id": "13c027bf-bcd3-48ad-a57d-2663de4244d1:build-test-module",
   "visibility": "private",
   "url": "https://github.com/cecilyViam/build-test-module",
   "description": "Minimal module for testing viam-cloud-build end-to-end",
